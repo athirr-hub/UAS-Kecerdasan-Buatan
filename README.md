@@ -1,6 +1,6 @@
 Model Prediktif Keterlambatan Pengiriman Logistik dan Optimasi Rute Distribusi Berbasis Komparasi Random Forest dan Support Vector Machine dengan Uniform Cost Search
 
-Proyek Final (UAS) Mata Kuliah Kecerdasan Buatan 
+Proyek Final (UAS) Mata Kuliah Kecerdasan Buatan.
 
 Informasi	Detail
 Nama
@@ -24,7 +24,7 @@ Sistem cerdas ini dirancang untuk memprediksi risiko keterlambatan pengiriman pa
 
 Struktur Repositori
 
-• E1E125050_La_Ode_Muhmmad_Faathir_Asshadiq_UAS_KB.ipynb — Notebook utama Google Colab berisi seluruh tahapan mulai dari inspeksi skema, pembersihan data, pelatihan & validasi silang model, evaluasi lintas-domain, algoritma UCS, hingga aplikasi Gradio.
+• [Ganti_Nama_File_Notebook_Anda].ipynb — Notebook utama Google Colab berisi seluruh tahapan mulai dari inspeksi skema, pembersihan data, pelatihan & validasi silang model, evaluasi lintas-domain, algoritma UCS, hingga aplikasi Gradio.
 • data_latih_280.csv — Sampel stratified 280 baris data latih dari dataset DataCo (80% dari total rasio 280:70) untuk menjaga reproduktibilitas hasil.
 • README.md — Dokumentasi proyek, ringkasan hasil eksperimen, dan pernyataan penggunaan AI.
 (Catatan: File data uji lokal tidak disertakan dalam repositori publik ini guna menjaga privasi dan mematuhi prinsip pelindungan data responden sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi).
@@ -44,12 +44,21 @@ Cara Menjalankan Proyek
 
 Ringkasan Hasil Utama & Keterbatasan
 
-• Validasi Silang 5-Fold (280 Data Latih DataCo):
-	• SVM (RBF): ROC-AUC Validasi = 0,720 (celah latih-validasi = 0,023, status: fit seimbang). Terpilih sebagai model utama sistem.
-	• Random Forest: ROC-AUC Validasi = 0,709 (celah latih-validasi = 0,068, status: fit seimbang).
-• Evaluasi Lintas-Domain (Data Uji Lokal Kendari):
-	• Pada seluruh data uji (n = 70), akurasi SVM sebesar 0,629 (ROC-AUC 0,381) dan Random Forest sebesar 0,571 (ROC-AUC 0,373), sedangkan pembanding baseline "selalu tebak tepat waktu" menghasilkan akurasi 0,743.
-	• Pada subset data bersih hasil audit kualitas data (n = 43), ROC-AUC Random Forest meningkat menjadi 0,507.
+
+Skenario Pengujian	Model / Pembanding	Akurasi	F1-Score	ROC-AUC	Keterangan
+Validasi Silang 5-Fold (DataCo, n = 280)
+	SVM (RBF)	0,686	0,666	0,720	Terpilih (celah latih-validasi = 0,023)
+Validasi Silang 5-Fold (DataCo, n = 280)
+	Random Forest	0,686	0,666	0,709	Fit seimbang (celah = 0,068)
+Data Uji Penuh (Kendari, n = 70)
+	SVM (RBF)	0,629	0,071	0,381	Terpengaruh domain shift
+Data Uji Penuh (Kendari, n = 70)
+	Random Forest	0,571	0,167	0,373	Terpengaruh domain shift
+Data Uji Penuh (Kendari, n = 70)
+	Baseline (Tebak Tepat Waktu)	0,743	0,000	0,500	Pembanding mayoritas kelas
+Data Uji Bersih Audit (Kendari, n = 43)
+	Random Forest	0,581	0,250	0,507	Meningkat setelah penyaringan anomali
+
 • Keterbatasan (Domain Shift): Penurunan metrik pada data uji lokal disebabkan oleh pergeseran karakteristik (domain shift) antara pola logistik ritel global DataCo dan pengiriman ekspedisi lokal di Indonesia, serta terbatasnya ukuran sampel uji.
 
 Pernyataan Penggunaan AI
