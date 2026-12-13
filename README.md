@@ -1,6 +1,6 @@
 Model Prediktif Keterlambatan Pengiriman Logistik dan Optimasi Rute Distribusi Berbasis Komparasi Random Forest dan Support Vector Machine dengan Uniform Cost Search
 
-Proyek Final (UAS) Mata Kuliah Kecerdasan Buatan (EEA63032) — Proyek Individu Berbasis Project-Based Learning (PjBL).
+Proyek Final (UAS) Mata Kuliah Kecerdasan Buatan 
 
 Informasi	Detail
 Nama
