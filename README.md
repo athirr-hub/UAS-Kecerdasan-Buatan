@@ -62,3 +62,9 @@ Sistem cerdas ini dirancang untuk memprediksi risiko keterlambatan pengiriman pa
 
 ## Pernyataan Penggunaan AI
 Pengembangan proyek ini memanfaatkan bantuan asisten AI (**Google Gemini**) dalam penyusunan kerangka struktur kode Python, perbaikan sintaks visualisasi grafik (kurva ROC dan graf jaringan UCS), serta penyuntingan dokumentasi laporan dan `README.md`. Seluruh proses pengumpulan data, pengukuran jarak peta lokal, eksekusi ulang eksperimen di Google Colab, verifikasi kesesuaian angka keluaran kode dengan laporan, serta pemahaman alur kerja algoritma telah diperiksa dan divalidasi secara mandiri oleh penulis.
+
+---
+
+## Demo Aplikasi Interaktif (Gradio)
+* *Tautan Aplikasi Langsung:* [Buka Simulasi Gradio](https://5cfa02003658336208.gradio.live)
+* Catatan: Tautan publik Gradio dari Google Colab bersifat sementara (aktif selama sesi runtime berjalan). Jika tautan sudah kedaluwarsa, silakan jalankan ulang notebook pada Google Colab untuk menghasilkan tautan aktif yang baru.
