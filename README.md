@@ -66,5 +66,5 @@ Pengembangan proyek ini memanfaatkan bantuan asisten AI (**Google Gemini**) dala
 ---
 
 ## Demo Aplikasi Interaktif (Gradio)
-* *Tautan Aplikasi Langsung:* [Buka Simulasi Gradio](https://5cfa02003658336208.gradio.live)
+* *Tautan Aplikasi Langsung:* [Buka Simulasi Gradio](https://779b6591702020c999.gradio.live)
 * Catatan: Tautan publik Gradio dari Google Colab bersifat sementara (aktif selama sesi runtime berjalan). Jika tautan sudah kedaluwarsa, silakan jalankan ulang notebook pada Google Colab untuk menghasilkan tautan aktif yang baru.
